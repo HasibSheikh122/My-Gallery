@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="CSS/style.css" rel="stylesheet">
+    </head>
+    <body>
+    <div class="container">
+        <h1>My Gallery</h1>
+       <div class="img-container">
+          <div class="image"><img src="images/abd.jpg" alt="abd"></div>
+          <div class="image"><img src="images/has.jpg" alt="abd"></div>
+          <div class="image"><img src="images/hum.jpg" alt="abd"></div>
+          <div class="image"><img src="images/nani.jpg" alt="abd"></div>
+          <div class="image"><img src="images/hum.jpg" alt="abd"></div>
+          <div class="image"><img src="images/abd.jpg" alt="abd"></div>
+        </div>
+        <div class="popup">
+            <span>&times;</span>
+            <img src="images/abd.jpg" alt="">
+        </div>
+    </div>
+    <script>
+        document.querySelectorAll('.img-container img').forEach(image =>{
+            image.onclick = () => {
+                document.querySelector('.popup').style.display = 'block';
+                document.querySelector('.popup img').src = image.getAttribute(src);
+
+
+            }
+
+        });
+        document.querySelector('.popup span').onclick = () => {
+            document.querySelector('.popup').style.display = 'none';
+
+        }
+    </script>
+
+    </body>
+</html>
